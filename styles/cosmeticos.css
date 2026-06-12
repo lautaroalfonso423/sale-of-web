@@ -1,0 +1,120 @@
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Georgia',serif;background:#faf7f5;color:#2c1a1a}
+
+  nav{background:#fff;padding:1rem 2rem;border-bottom:1px solid #e8ddd6}
+  .card-nav{display:flex;justify-content:space-between;align-items:center}
+  .nav-brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:#2c1a1a}
+  .title-web{font-size:1.1rem;font-weight:400;letter-spacing:.12em;text-transform:uppercase;color:#8b5e52}
+  .nav-links{display:flex;gap:2rem}
+  .nav-links a{color:#6b4c4c;text-decoration:none;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;transition:color .2s}
+  .nav-links a:hover{color:#c9836a}
+
+  /* ===== MAIN ===== */
+  main{background:#faf7f5;font-family:'Georgia',serif}
+
+  /* Hero */
+  .hero{display:grid;grid-template-columns:1fr 1fr;min-height:520px;overflow:hidden}
+  .hero-left{background:linear-gradient(160deg,#f9ede8,#f0d8cf);display:flex;flex-direction:column;justify-content:center;padding:4rem 3rem}
+  .hero-eyebrow{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:#c9836a;margin-bottom:1rem}
+  .hero h2{font-size:3rem;font-weight:400;line-height:1.2;color:#2c1a1a;margin-bottom:1.2rem}
+  .hero h2 em{font-style:italic;color:#8b5e52}
+  .hero-sub{font-size:.95rem;color:#7a5a56;line-height:1.8;margin-bottom:2rem;max-width:380px}
+  .hero-right{background:#e8d5cc;display:flex;align-items:center;justify-content:center;font-size:9rem;position:relative;overflow:hidden}
+  .hero-right::before{content:'';position:absolute;width:350px;height:350px;border-radius:50%;background:#d4bdb5;opacity:.4;top:-60px;right:-60px}
+  .hero-right::after{content:'';position:absolute;width:200px;height:200px;border-radius:50%;background:#c9a99e;opacity:.3;bottom:-30px;left:20px}
+  .hero-emoji{position:relative;z-index:1}
+
+  .btn-primary{display:inline-block;background:#2c1a1a;color:#faf7f5;padding:.8rem 2rem;font-size:.82rem;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;transition:background .2s;font-family:'Georgia',serif}
+  .btn-primary:hover{background:#8b5e52}
+  .btn-outline{display:inline-block;border:1px solid #2c1a1a;color:#2c1a1a;padding:.8rem 2rem;font-size:.82rem;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;transition:all .2s;font-family:'Georgia',serif}
+  .btn-outline:hover{background:#2c1a1a;color:#faf7f5}
+  .hero-btns{display:flex;gap:1rem;flex-wrap:wrap}
+
+  /* Franja elegante */
+  .strip{background:#2c1a1a;color:#e8d5cc;text-align:center;padding:.75rem;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase}
+
+  /* Sección base */
+  .sec{padding:4.5rem 2rem;max-width:1100px;margin:0 auto}
+  .sec-head{text-align:center;margin-bottom:3rem}
+  .sec-head h2{font-size:2rem;font-weight:400;color:#2c1a1a;margin-bottom:.5rem}
+  .sec-head p{color:#9a7070;font-size:.9rem;letter-spacing:.05em}
+  .accent{color:#8b5e52;font-style:italic}
+
+  /* Bestsellers */
+  .products-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2rem}
+  .product-card{background:#fff;border:1px solid #ecdcd6;cursor:pointer;transition:box-shadow .2s,transform .2s;position:relative}
+  .product-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px #c9836a18}
+  .product-badge{position:absolute;top:1rem;left:1rem;background:#2c1a1a;color:#e8d5cc;font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;padding:.3rem .7rem}
+  .product-img{height:220px;background:linear-gradient(135deg,#f5e8e2,#e8d0c8);display:flex;align-items:center;justify-content:center;font-size:5rem}
+  .product-body{padding:1.25rem 1.25rem 1.5rem}
+  .product-category{font-size:.7rem;letter-spacing:.15em;text-transform:uppercase;color:#c9836a;margin-bottom:.4rem}
+  .product-name{font-size:1.05rem;color:#2c1a1a;margin-bottom:.3rem}
+  .product-desc{font-size:.82rem;color:#9a7070;line-height:1.7;margin-bottom:1rem}
+  .product-footer{display:flex;justify-content:space-between;align-items:center}
+  .product-price{font-size:1.15rem;color:#2c1a1a}
+  .product-btn{background:transparent;border:1px solid #2c1a1a;color:#2c1a1a;padding:.4rem 1rem;font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;font-family:'Georgia',serif;transition:all .2s}
+  .product-btn:hover{background:#2c1a1a;color:#faf7f5}
+
+  /* Ritual / Pasos */
+  .ritual-bg{background:#f5ede9;padding:4.5rem 2rem}
+  .ritual-inner{max-width:1100px;margin:0 auto}
+  .steps-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem;margin-top:3rem}
+  .step{text-align:center;padding:2rem 1.5rem;background:#fff;border:1px solid #ecdcd6}
+  .step-num{font-size:2.5rem;font-weight:400;color:#d4bdb5;margin-bottom:.75rem;font-style:italic}
+  .step-title{font-size:.9rem;letter-spacing:.1em;text-transform:uppercase;color:#2c1a1a;margin-bottom:.6rem}
+  .step-desc{font-size:.82rem;color:#9a7070;line-height:1.7}
+
+  /* Ingredientes banner */
+  .ingredients-banner{display:grid;grid-template-columns:1fr 1fr;overflow:hidden;max-width:100%}
+  .ing-left{background:#2c1a1a;color:#faf7f5;padding:4rem 3rem;display:flex;flex-direction:column;justify-content:center}
+  .ing-left h2{font-size:2rem;font-weight:400;line-height:1.3;margin-bottom:1.2rem}
+  .ing-left p{color:#c9b0a8;font-size:.9rem;line-height:1.8;margin-bottom:2rem}
+  .ing-list{list-style:none;display:flex;flex-direction:column;gap:.7rem;margin-bottom:2rem}
+  .ing-list li{display:flex;align-items:center;gap:.75rem;font-size:.85rem;color:#e8d5cc}
+  .ing-list li::before{content:'✦';color:#c9836a;font-size:.7rem}
+  .ing-right{background:linear-gradient(135deg,#e8d5cc,#d4bdb5);display:flex;align-items:center;justify-content:center;font-size:8rem;min-height:360px}
+
+  /* Categorías */
+  .cats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1.25rem}
+  .cat-card{border:1px solid #ecdcd6;background:#fff;padding:2rem 1rem;text-align:center;text-decoration:none;display:block;transition:all .2s;cursor:pointer}
+  .cat-card:hover{background:#f5ede9;border-color:#c9836a}
+  .cat-icon{font-size:2.2rem;margin-bottom:.75rem}
+  .cat-name{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:#2c1a1a}
+  .cat-count{font-size:.72rem;color:#c9836a;margin-top:.25rem}
+
+  /* Reviews */
+  .reviews-bg{background:#fff;padding:4.5rem 2rem}
+  .reviews-inner{max-width:1100px;margin:0 auto}
+  .reviews-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem;margin-top:3rem}
+  .review-card{border:1px solid #ecdcd6;padding:2rem;background:#faf7f5}
+  .stars{color:#c9836a;font-size:.9rem;letter-spacing:.1em;margin-bottom:.75rem}
+  .review-text{font-size:.88rem;color:#6b4c4c;line-height:1.8;margin-bottom:1.25rem;font-style:italic}
+  .reviewer{display:flex;align-items:center;gap:.75rem}
+  .reviewer-avatar{width:38px;height:38px;border-radius:50%;background:#e8d5cc;display:flex;align-items:center;justify-content:center;font-size:.8rem;font-weight:400;color:#8b5e52;font-style:italic}
+  .reviewer-name{font-size:.85rem;color:#2c1a1a}
+  .reviewer-info{font-size:.72rem;color:#b09090;letter-spacing:.05em}
+
+  /* Stats */
+  .stats-strip{background:#8b5e52;display:flex;justify-content:center;gap:4rem;flex-wrap:wrap;padding:2.5rem 2rem}
+  .stat{text-align:center}
+  .stat-num{font-size:1.8rem;color:#faf7f5;font-weight:400}
+  .stat-label{font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;color:#e8d5cc;margin-top:.25rem}
+
+  /* CTA */
+  .cta-section{text-align:center;padding:5rem 2rem;background:#f5ede9}
+  .cta-section h2{font-size:2rem;font-weight:400;color:#2c1a1a;margin-bottom:.75rem}
+  .cta-section h2 em{font-style:italic;color:#8b5e52}
+  .cta-section p{color:#9a7070;font-size:.9rem;max-width:460px;margin:0 auto 2.5rem;line-height:1.8}
+  .cta-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+
+  /* Footer stub */
+  footer{background:#2c1a1a;color:#c9b0a8;padding:3rem 2rem 1.5rem;font-family:'Georgia',serif}
+  .footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2.5rem;margin-bottom:2rem}
+  .brand-title{color:#e8d5cc;font-size:1rem;font-weight:400;letter-spacing:.1em;text-transform:uppercase;margin:.75rem 0 .5rem}
+  .brand-description{color:#9a7070;font-size:.82rem;line-height:1.7}
+  .column-title{color:#e8d5cc;font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;margin-bottom:1rem}
+  .contact-list{list-style:none;display:flex;flex-direction:column;gap:.6rem;font-size:.82rem}
+  .maps-btn,.social-link{display:inline-flex;align-items:center;gap:.5rem;color:#c9836a;text-decoration:none;font-size:.82rem;margin-top:.75rem;letter-spacing:.05em}
+  .footer-socials{display:flex;flex-direction:column;gap:.6rem}
+  .footer-bottom{border-top:1px solid #3d2828;padding-top:1.25rem;text-align:center;color:#5a3a3a;font-size:.75rem;letter-spacing:.08em}

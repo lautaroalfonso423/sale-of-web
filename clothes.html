@@ -1,67 +1,158 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tu Pagina Web</title>
+    <title>Moda & Estilo | Tienda de Ropa</title>
+    <!-- Font Awesome para los iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Tu archivo de estilos con nombres únicos -->
+    <link rel="stylesheet" href="./styles/moda.css">
 </head>
-<body>
-<nav class="nav-initial">
-    <div class="card-nav">
-       <a href="#" class="nav-brand">
-            <div class="nav-logo-container">
-                <img src="./assets/logo.png" alt="Logo" class="nav-logo">
+<body class="clth-body-reset">
+
+<nav class="clth-navbar">
+    <div class="clth-nav-wrapper">
+        <a href="#" class="clth-brand-link">
+            <div class="clth-logo-box">
+                <i class="fas fa-shopping-bag clth-icon-logo"></i>
             </div>
-            <h1 class="title-web">Nombre de su Pagina Web</h1>
+            <h1 class="clth-main-title">Moda & Estilo</h1>
         </a>
-        <div class="nav-links">
-            <a href="#" class="sub-init">Inicio</a>
-            <a href="#" class="sub-about">Sobre Nosotros</a>
-            <a href="#" class="sub-contact">Contactos</a>
+        <div class="clth-menu-links">
+            <a href="./home.html" class="clth-menu-item clth-item-active">Inicio</a>
+            <a href="#clth-cat-section" class="clth-menu-item">Categorías</a>
+            <a href="#clth-prod-section" class="clth-menu-item">Productos</a>
+            <a href="#clth-info-footer" class="clth-menu-item">Contacto</a>
         </div>
     </div>
 </nav>
-<main>
-        <div class="nav-links">
-            <a href="./home.html" class="sub-init">Inicio</a>
+
+<main class="clth-main-content">
+    <!-- SECCIÓN HERO / BANNER PRINCIPAL -->
+    <section class="clth-hero-banner">
+        <div class="clth-hero-text">
+            <h2>Nueva Colección 2026</h2>
+            <p>Descubre las últimas tendencias en moda urbana y elegante con envíos a todo el país.</p>
+            <a href="#clth-prod-section" class="clth-hero-btn">Ver Catálogo</a>
         </div>
-</main>
-<footer>
-    <div class="footer-grid">
-        <!-- Columna 1: Info de la Marca -->
-        <div class="footer-brand">
-            <div class="footer-logo-container">
-                <img alt="Logo" class="footer-logo">
+    </section>
+
+    <!-- SECCIÓN CATEGORÍAS -->
+    <section id="clth-cat-section" class="clth-categories-block">
+        <h2 class="clth-section-heading">Explora las Categorías</h2>
+        <div class="clth-categories-container">
+            <div class="clth-category-box">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500" alt="Ropa de Mujer">
+                <div class="clth-category-mask"><h3>Mujer</h3></div>
             </div>
-            <h1 class="brand-title">Nombre de su Pagina Web</h1>
-            <p class="brand-description">Descripción corta y elegante de la misma, conectando con tus clientes.</p>
+            <div class="clth-category-box">
+                <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?w=500" alt="Ropa de Hombre">
+                <div class="clth-category-mask"><h3>Hombre</h3></div>
+            </div>
+            <div class="clth-category-box">
+                <img src="https://images.unsplash.com/photo-1607345366928-199ea26cfe3e?w=500" alt="Accesorios">
+                <div class="clth-category-mask"><h3>Accesorios</h3></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN PRODUCTOS DESTACADOS -->
+    <section id="clth-prod-section" class="clth-products-block">
+        <h2 class="clth-section-heading">Productos Destacados</h2>
+        <div class="clth-products-container">
+            
+            <!-- Producto 1 -->
+            <div class="clth-item-card">
+                <div class="clth-item-media">
+                    <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=500" alt="Prenda 1">
+                    <span class="clth-badge-new">Nuevo</span>
+                </div>
+                <div class="clth-item-details">
+                    <h3 class="clth-item-title">Tapado Minimalist Autumn</h3>
+                    <p class="clth-item-price">$45.000</p>
+         
+                </div>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="clth-item-card">
+                <div class="clth-item-media">
+                    <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=500" alt="Prenda 2">
+                </div>
+                <div class="clth-item-details">
+                    <h3 class="clth-item-title">Remera Oversize Black</h3>
+                    <p class="clth-item-price">$18.500</p>
+                   
+                </div>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="clth-item-card">
+                <div class="clth-item-media">
+                    <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=500" alt="Prenda 3">
+                    <span class="clth-badge-new">Sale</span>
+                </div>
+                <div class="clth-item-details">
+                    <h3 class="clth-item-title">Jeans Slim Fit Blue</h3>
+                    <p class="clth-item-price"> $24.000</p>
+            
+                </div>
+            </div>
+
+            <!-- Producto 4 -->
+            <div class="clth-item-card">
+                <div class="clth-item-media">
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=500" alt="Prenda 4">
+                </div>
+                <div class="clth-item-details">
+                    <h3 class="clth-item-title">Campera Bomber Urban</h3>
+                    <p class="clth-item-price">$52.000</p>
+                    <!-- <button class="clth-btn-cart"><i class="fas fa-shopping-cart"></i> Añadir</button> -->
+                </div>
+            </div>
+
+        </div>
+    </section>
+</main>
+
+<footer id="clth-info-footer" class="clth-main-footer">
+    <div class="clth-footer-grid">
+        <!-- Columna 1: Info de la Marca -->
+        <div class="clth-footer-column-brand">
+            <div class="clth-footer-logo-box">
+                <i class="fas fa-shopping-bag clth-footer-icon-logo"></i>
+            </div>
+            <h1 class="clth-footer-brand-title">Moda & Estilo</h1>
+            <p class="clth-footer-brand-desc">Tu tienda de confianza para encontrar looks únicos que se adaptan a tu personalidad. Inspirando tendencias desde 2026.</p>
         </div>
 
         <!-- Columna 2: Contacto -->
-        <div class="footer-contact">
-            <h2 class="column-title">Contactos</h2>
-            <ul class="contact-list">
-                <li><i class="fas fa-map-marker-alt"></i> Ubicación del Lugar</li>
-                <li><i class="fas fa-envelope"></i> email@ejemplo.com</li>
+        <div class="clth-footer-column-info">
+            <h2 class="clth-footer-subtitle">Contactos</h2>
+            <ul class="clth-footer-contact-items">
+                <li><i class="fas fa-map-marker-alt"></i> Av. Santa Fe 1234, CABA</li>
+                <li><i class="fas fa-envelope"></i> ventas@modaestilo.com</li>
                 <li><i class="fas fa-phone-alt"></i> +54 11 1234-5678</li>
             </ul>
-            <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="maps-btn">
+            <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="clth-btn-maps">
                 <i class="fas fa-map-marked-alt"></i> Ver en Maps
             </a>
         </div>
 
-        <div class="footer-social-section">
-            <h2 class="column-title">Nuestras Redes</h2>
-            <div class="footer-socials">
-                <a href="https://wa.me/tu-numero" target="_blank" rel="noopener noreferrer" class="social-link" title="WhatsApp">
+        <!-- Columna 3: Redes Sociales -->
+        <div class="clth-footer-column-socials">
+            <h2 class="clth-footer-subtitle">Nuestras Redes</h2>
+            <div class="clth-social-links-list">
+                <a href="https://wa.me/541112345678" target="_blank" rel="noopener noreferrer" class="clth-social-item" title="WhatsApp">
                     <i class="fab fa-whatsapp"></i>
                     <span>WhatsApp</span>
                 </a>
-                <a href="https://instagram.com/tu-usuario" target="_blank" rel="noopener noreferrer" class="social-link" title="Instagram">
+                <a href="https://instagram.com/tu-usuario" target="_blank" rel="noopener noreferrer" class="clth-social-item" title="Instagram">
                     <i class="fab fa-instagram"></i>
                     <span>Instagram</span>
                 </a>
-                <a href="https://facebook.com/tu-pagina" target="_blank" rel="noopener noreferrer" class="social-link" title="Facebook">
+                <a href="https://facebook.com/tu-pagina" target="_blank" rel="noopener noreferrer" class="clth-social-item" title="Facebook">
                     <i class="fab fa-facebook-f"></i>
                     <span>Facebook</span>
                 </a>
@@ -69,12 +160,10 @@
         </div>
     </div>
     
-    <div class="footer-bottom">
-        <p class="footer-copy">&copy; 2026 Tu Marca. Todos los derechos reservados.</p>
+    <div class="clth-footer-credits">
+        <p class="clth-copyright">© 2026 Moda & Estilo. Todos los derechos reservados.</p>
     </div>
 </footer>
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-<link rel="stylesheet" href="./styles/styles_initial.css">
 </body>
 </html>

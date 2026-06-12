@@ -1,0 +1,397 @@
+/* --- CONFIGURACIÓN GENERAL CON PREFIJOS --- */
+.clth-body-reset {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+.clth-body-reset * {
+    box-sizing: border-box;
+}
+
+.clth-body-reset a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* --- MENÚ DE NAVEGACIÓN --- */
+.clth-navbar {
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.clth-nav-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.clth-brand-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.clth-icon-logo {
+    font-size: 1.5rem;
+    color: #ff4757;
+}
+
+.clth-main-title {
+    font-size: 1.3rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.clth-menu-links {
+    display: flex;
+    gap: 20px;
+}
+
+.clth-menu-item {
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+    padding: 5px 0;
+}
+
+.clth-menu-item:hover, 
+.clth-item-active {
+    color: #ff4757;
+    border-bottom: 2px solid #ff4757;
+}
+
+/* --- SECCIÓN HERO --- */
+.clth-hero-banner {
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1600') center/cover no-repeat;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.clth-hero-text h2 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.clth-hero-text p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    max-width: 600px;
+}
+
+.clth-hero-btn {
+    background-color: #ff4757;
+    color: white;
+    padding: 12px 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 4px;
+    transition: background 0.3s;
+    display: inline-block;
+}
+
+.clth-hero-btn:hover {
+    background-color: #ff2e44;
+}
+
+/* --- SECCIONES COMUNES --- */
+.clth-section-heading {
+    text-align: center;
+    font-size: 2rem;
+    margin: 50px 0 30px 0;
+    position: relative;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.clth-section-heading::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #ff4757;
+    margin: 10px auto 0 auto;
+}
+
+/* --- SECCIÓN CATEGORÍAS --- */
+.clth-categories-block {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.clth-categories-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.clth-category-box {
+    position: relative;
+    height: 250px;
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.clth-category-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.clth-category-mask {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s;
+}
+
+.clth-category-mask h3 {
+    color: white;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    border: 2px solid white;
+    padding: 10px 20px;
+    margin: 0;
+}
+
+.clth-category-box:hover img {
+    transform: scale(1.1);
+}
+
+.clth-category-box:hover .clth-category-mask {
+    background: rgba(0,0,0,0.5);
+}
+
+/* --- SECCIÓN PRODUCTOS --- */
+.clth-products-block {
+    max-width: 1200px;
+    margin: 0 auto 80px auto;
+    padding: 0 20px;
+}
+
+.clth-products-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.clth-item-card {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s;
+}
+
+.clth-item-card:hover {
+    transform: translateY(-5px);
+}
+
+.clth-item-media {
+    position: relative;
+    height: 320px;
+    background-color: #eaeaea;
+}
+
+.clth-item-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.clth-badge-new {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #ff4757;
+    color: white;
+    padding: 4px 10px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 3px;
+}
+
+.clth-item-details {
+    padding: 20px;
+    text-align: center;
+}
+
+.clth-item-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.clth-item-price {
+    font-size: 1.2rem;
+    color: #ff4757;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.clth-price-old {
+    font-size: 0.95rem;
+    color: #aaa;
+    text-decoration: line-through;
+    margin-right: 5px;
+}
+
+.clth-btn-cart {
+    width: 100%;
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.clth-btn-cart:hover {
+    background-color: #ff4757;
+}
+
+/* --- PIE DE PÁGINA (FOOTER) --- */
+.clth-main-footer {
+    background-color: #1e1e24;
+    color: #cccccc;
+    padding: 60px 20px 20px 20px;
+}
+
+.clth-footer-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 40px;
+}
+
+.clth-footer-icon-logo {
+    font-size: 2rem;
+    color: #ff4757;
+    margin-bottom: 10px;
+}
+
+.clth-footer-brand-title {
+    color: white;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    margin-top: 0;
+}
+
+.clth-footer-brand-desc {
+    line-height: 1.6;
+    font-size: 0.9rem;
+}
+
+.clth-footer-subtitle {
+    color: white;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    margin-top: 0;
+}
+
+.clth-footer-contact-items {
+    list-style: none;
+    padding: 0;
+}
+
+.clth-footer-contact-items li {
+    margin-bottom: 12px;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.clth-footer-contact-items i {
+    color: #ff4757;
+}
+
+.clth-btn-maps {
+    display: inline-block;
+    margin-top: 15px;
+    background-color: #3a3a44;
+    color: white;
+    padding: 8px 15px;
+    font-size: 0.85rem;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.clth-btn-maps:hover {
+    background-color: #ff4757;
+}
+
+.clth-social-links-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.clth-social-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.95rem;
+    transition: color 0.3s;
+}
+
+.clth-social-item:hover {
+    color: #ff4757;
+}
+
+.clth-social-item i {
+    font-size: 1.2rem;
+}
+
+.clth-footer-credits {
+    max-width: 1200px;
+    margin: 40px auto 0 auto;
+    padding-top: 20px;
+    border-top: 1px solid #3a3a44;
+    text-align: center;
+    font-size: 0.85rem;
+}
+
+/* --- DISEÑO RESPONSIVO (MÓVILES) --- */
+@media (max-width: 768px) {
+    .clth-nav-wrapper {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .clth-hero-text h2 {
+        font-size: 2rem;
+    }
+    .clth-hero-text p {
+        font-size: 1rem;
+    }
+}
