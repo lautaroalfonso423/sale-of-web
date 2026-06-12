@@ -1,0 +1,368 @@
+:root {
+    --bg: #f8f6f3;
+    --surface: #ffffff;
+    --text: #2d221d;
+    --muted: #7a6758;
+    --primary: #a98467;
+    --primary-light: #f3ece6;
+    --border: #e8ddd2;
+    --shadow: 0 10px 30px rgba(45, 34, 29, 0.04);
+    --shadow-hover: 0 20px 40px rgba(45, 34, 29, 0.08);
+    --radius-lg: 24px;
+    --radius-md: 14px;
+    --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* =====================
+   NAVBAR
+   ===================== */
+.nav-initial {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid rgba(232, 221, 210, 0.5);
+    padding: 0.85rem 1.5rem;
+}
+
+.card-nav {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    text-decoration: none;
+}
+
+.nav-logo-container {
+    height: 40px;
+    display: flex;
+    align-items: center;
+}
+
+.nav-logo {
+    height: 100%;
+    width: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.title-web {
+    color: var(--text); /* Cambiado a text para mayor seriedad corporativa */
+    font-size: 1.2rem;
+    font-weight: 700;
+    letter-spacing: -0.3px;
+    transition: var(--transition);
+}
+
+.nav-brand:hover .title-web {
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--muted);
+    font-weight: 600;
+    font-size: 0.95rem;
+    position: relative;
+    padding: 0.4rem 0;
+    transition: var(--transition);
+}
+
+.nav-links a:hover {
+    color: var(--text);
+}
+
+/* Línea animada sutil para desktop */
+@media (min-width: 768px) {
+    .nav-links a::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        width: 0;
+        height: 2px;
+        background-color: var(--primary);
+        transition: var(--transition);
+        transform: translateX(-50%);
+    }
+    .nav-links a:hover::after {
+        width: 80%;
+    }
+}
+
+/* =====================
+   MAIN / GRID DE RUBROS
+   ===================== */
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 3rem 1.5rem 5rem;
+}
+
+.title-rubro {
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    text-align: center;
+    color: var(--text);
+    font-weight: 700;
+    margin-bottom: 3rem;
+    letter-spacing: -0.5px;
+    line-height: 1.2;
+}
+
+.grid-rubros {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+}
+
+.card-rubro {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    min-height: 140px;
+    padding: 2rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    text-decoration: none;
+    color: var(--text);
+    font-size: 1.1rem;
+    font-weight: 700;
+    box-shadow: var(--shadow);
+    transition: var(--transition);
+}
+
+.card-rubro:hover {
+    transform: translateY(-4px); /* Menos exagerado, más elegante */
+    border-color: var(--primary);
+    background: var(--surface);
+    box-shadow: var(--shadow-hover);
+}
+
+/* =====================
+   FOOTER
+   ===================== */
+footer {
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: 4rem 1.5rem 2rem;
+}
+
+.footer-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+}
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.brand-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.brand-description {
+    color: var(--muted);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.column-title {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--text);
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin-bottom: 1.25rem;
+}
+
+.contact-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.contact-list li {
+    color: var(--muted);
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    line-height: 1.4;
+}
+
+.contact-list li i {
+    color: var(--primary);
+    width: 16px;
+    text-align: center;
+}
+
+/* Botones de Redes Sociales */
+.footer-socials {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    text-decoration: none;
+    color: var(--muted);
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: var(--radius-md);
+    min-height: 30px;
+    transition: var(--transition);
+}
+
+.social-link i {
+    font-size: 1.1rem;
+    transition: var(--transition);
+}
+
+.social-link:hover {
+    color: var(--text);
+    border-color: var(--primary);
+    background: var(--surface);
+}
+
+/* Botón Maps Mejorado */
+.maps-btn {
+    width: 100%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    margin-top: 1.25rem;
+    padding: 0.85rem;
+    border-radius: var(--radius-md);
+    background: var(--primary);
+    color: white;
+    font-weight: 700;
+    font-size: 0.9rem;
+    border: 1px solid transparent;
+    transition: var(--transition);
+}
+
+.maps-btn:hover {
+    background: var(--text); /* Cambio sutil de color para feedback de acción */
+    transform: translateY(-2px);
+}
+
+/* Copyright */
+.footer-bottom {
+    max-width: 1200px;
+    margin: 3rem auto 0;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    text-align: center;
+}
+
+.footer-copy {
+    color: var(--muted);
+    font-size: 0.85rem;
+}
+
+/* =====================
+   RESPONSIVE: TABLET (768px)
+   ===================== */
+@media (min-width: 768px) {
+    .grid-rubros {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 3rem;
+    }
+}
+
+/* =====================
+   RESPONSIVE: DESKTOP (1100px)
+   ===================== */
+@media (min-width: 1100px) {
+    .grid-rubros {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: 2fr 1.2fr 1.5fr; /* Distribución de columnas asimétrica más premium */
+    }
+
+    .footer-socials {
+        grid-template-columns: 1fr; /* En desktop queda más limpio de forma vertical */
+    }
+    
+    .maps-btn {
+        max-width: max-content; /* El botón no se estira de forma gigante en monitores grandes */
+        padding: 0.8rem 2rem;
+    }
+}
+
+/* =====================
+   RESPONSIVE EXCLUSIVO: MOBILE (Pantallas chicas)
+   ===================== */
+@media (max-width: 600px) {
+    .card-nav {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        gap: 1.25rem;
+    }
+
+    .footer-socials {
+        grid-template-columns: 1fr; /* En pantallas muy pequeñas, las redes se apilan mejor */
+    }
+}
